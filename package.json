@@ -17,9 +17,9 @@
     ],
     "description": "Shared strict PHPStan 2 configuration for PHP 8.5 libraries and applications.",
     "devDependencies": {
-        "@tomaschochola/tooling-eslint": "file:../tooling-eslint",
-        "@tomaschochola/tooling-prettier": "file:../tooling-prettier",
-        "@tomaschochola/tooling-trimmer": "file:../tooling-trimmer"
+        "@tomaschochola/tooling-eslint": "git+https://github.com/tomaschochola/tooling-eslint.git",
+        "@tomaschochola/tooling-prettier": "git+https://github.com/tomaschochola/tooling-prettier.git",
+        "@tomaschochola/tooling-trimmer": "git+https://github.com/tomaschochola/tooling-trimmer.git"
     },
     "funding": {
         "type": "github",
